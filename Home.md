@@ -15,3 +15,5 @@
   * userId
   * commitId
   * offerId
+* Use the following command to get them
+  * sessionStorage.getItem("NAME OF SESSION VARILABLE")
