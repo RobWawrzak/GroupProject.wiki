@@ -9,3 +9,9 @@
 * This contains the user object created by firebase.auth and the reference example to the user object created in the database. The combination of these two:
   * Provides us with all the details about the user necessary to operate our app
   * Tells us when the user is logged in and when the user is logged out
+
+## Session Varilables
+* Available when relevant are the following session varilables:
+  * userId
+  * commitId
+  * offerId
