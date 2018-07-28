@@ -20,4 +20,4 @@
 
 ## Reference Apps
   * Sample Login Page [https://robwawrzak.github.io/GroupProject/login-dp/login.html](https://robwawrzak.github.io/GroupProject/login-dp/login.html)
-  * Session Variable Modifier App 
+  * Session Variable Modifier App [https://robwawrzak.github.io/GroupProject/sessionVar/session.html](https://robwawrzak.github.io/GroupProject/sessionVar/session.html)
