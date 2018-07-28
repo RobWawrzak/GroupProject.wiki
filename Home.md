@@ -17,3 +17,6 @@
   * offerId
 * Use the following command to get them
   * sessionStorage.getItem("NAME OF SESSION VARILABLE")
+
+## Reference Apps
+  * Sample Login Page [https://robwawrzak.github.io/GroupProject/login-dp/login.html](https://robwawrzak.github.io/GroupProject/login-dp/login.html)
