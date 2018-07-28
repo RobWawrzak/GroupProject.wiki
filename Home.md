@@ -11,12 +11,13 @@
   * Tells us when the user is logged in and when the user is logged out
 
 ## Session Varilables
-* Available when relevant are the following session varilables:
+* You can assume the following session are available when coding your pages:
   * userId
   * commitId
   * offerId
 * Use the following command to get them
   * sessionStorage.getItem("NAME OF SESSION VARILABLE")
+* If you need any more information about the object, you must use firebase.database() to access the users object specifying the UID.
 
 ## Reference Apps
   * Sample Login Page [https://robwawrzak.github.io/GroupProject/login-dp/login.html](https://robwawrzak.github.io/GroupProject/login-dp/login.html)
