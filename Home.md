@@ -13,7 +13,6 @@
 ## Session Varilables
 * You can assume the following session are available when coding your pages:
   * userId
-  * commitId
   * offerId
 * Use the following command to get them
   * sessionStorage.getItem("NAME OF SESSION VARILABLE")
